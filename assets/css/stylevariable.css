@@ -1,0 +1,55 @@
+/* reset básico */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* layout simple */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f6f8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 20px;
+}
+
+.container {
+  text-align: center;
+  gap: 16px;
+}
+
+/* div #key: 200x200, fondo blanco y borde negro */
+#key {
+  width: 200px;
+  height: 200px;
+  margin: 18px auto 0;
+  background: #fff;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  user-select: none;
+}
+.created {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 12px;
+}
+
+/* estilo común para cuadros creados (200x200) */
+.created .box {
+  width: 200px;
+  height: 200px;
+  border: 2px solid #000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  color: #fff;
+}
